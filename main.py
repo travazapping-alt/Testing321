@@ -31,9 +31,9 @@ def keep_alive():
 
 
 # --- Telegram Bot ---
-TOKEN = os.environ.get("8862522609:AAESsbwR3yHDf5_5fS9QfH5sygvw6H1158s")
+TOKEN = os.environ.get("8997208988:AAEH0t2Wxu-WOOL49OQL27gR1jW2sT5ItBg")
 if not TOKEN:
-    raise RuntimeError("BOT_TOKEN environment variable set nahi hai.")
+    raise RuntimeError("8997208988:AAEH0t2Wxu-WOOL49OQL27gR1jW2sT5ItBg environment variable set nahi hai.")
 
 START_TIME = time.time()
 
